@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Personal Website</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>My Personal Website</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about-me">About Me</a></li>
+                    <li><a href="#my-hobbies">My Hobbies</a></li>
+                    <li><a href="#my-favorites">My Favorites</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <article id="about-me">
+                <h2>About Myself</h2>
+                <section>
+                    <h3>Personal Information</h3>
+                    <figure>
+                        <img src="https://scontent.fcgy2-1.fna.fbcdn.net/v/t39.30808-6/535433233_1331046891692944_2907803160116282272_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s206x206_tt6&_nc_cat=102&ccb=1-7&_nc_sid=7a06f5&_nc_eui2=AeEzsHia5ZSoGBjuQ6J5Fh_YA0njtZhKmIMDSeO1mEqYgyqkBP9QFrQBGOP692rqY_JgPPLZYwkyiWvfnzAQvkIr&_nc_ohc=vKWgKD72GHQQ7kNvwEG8yms&_nc_oc=AdnDvBq_uOdohlDpawjtuVJM3b7zfmGKDPkDQvs0m7ceRl57ECgo-KBQLEIVYyUyrWA&_nc_zt=23&_nc_ht=scontent.fcgy2-1.fna&_nc_gid=r-YCx--lB1N0UZkFNxcyeA&oh=00_Afq0J_Mw2IFn6tgpJWGL7Abiyv6l9JrZnZ3gkftVyX3DaA&oe=696BAE78" alt="Profile Image" class="profile-img">
+                    </figure>
+                    <p><strong>Name:</strong> KRAEG P SUAPERO </p>
+                    <p><strong>Birthdate:</strong> May 27, 2004 </p>
+                    <p><strong>Address:</strong> P5 Rizal Buenavista Agusan Del Norte </p>
+                    <p><strong>Job:</strong> BSIT-2</p>
+                </section>
+                <section>
+                    <h3>Childhood</h3>
+                    <p>I grew up in a small town, playing outside and exploring nature.</p>
+                </section>
+                <section>
+                    <h3>Teenage Life</h3>
+                    <p>During my teens, I discovered a passion for coding and sports.</p>
+                </section>
+                
+            </article>
+
+            <article id="my-hobbies">
+                <h2>My Hobbies</h2>
+                <section>
+                    <h3>Inside the Home</h3>
+                    <ul>
+                        <li>Playing instruments</li>
+                        <li>Playing video games</li>
+                        <li>Cooking</li>
+                    </ul>
+                </section>
+                <section>
+                    <h3>Outside the Home</h3>
+                    <ul>
+                        <li>basketball</li>
+                        <li>Cycling</li>
+                        <li>Photography</li>
+                    </ul>
+                </section>
+            </article>
+
+            <article id="my-favorites">
+                <h2>My Favorites</h2>
+                <section>
+                    <h3>Favorite MusicArtist</h3>
+                    <figure>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKBs5s08aZpKmNO8vAis2GSdzpnW-5Z4qcvA&s" alt="Favorite music Artist">
+                        <figcaption>Jong Madaliday - I like the way he sing and i love his voice.</figcaption>
+                    </figure>
+                </section>
+                <section>
+                    <h3>Favorite Food</h3>
+                    <figure>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlH8Jsv36Mg72qvijsiIILUW7Ab1cOrrbeWRsRntxSnkkZFF6wUONI9QUGUJpt9sgXDL7j5g36hK4KpVpd9V4H8TxonezWbKdDrSXDAejN&s=10" alt="Favorite Food">
+                        <figcaption>fried chicken - so crunchy and always delicious.</figcaption>
+                    </figure>
+                </section>
+                <section>
+                    <h3>Favorite Place</h3>
+                    <figure>
+                        <img src="https://faw-marketing.transforms.svdcdn.com/production/images/White-beach-Boracay-Philippines.jpg?w=320&h=500&q=80&auto=format&fit=crop&crop=focalpoint&fp-x=0.5018&fp-y=0.5684&dm=1747995515&s=0d21b583e7c6fd078a2f844dd54dd363" alt="Favorite Place">
+                        <figcaption> Boracay - Relaxing waves and sunsets.</figcaption>
+                    </figure>
+                </section>
+            </article>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Kraeg P Suapero.</p>
+        </footer>
+    </body>
+    </html>
+
+
+
